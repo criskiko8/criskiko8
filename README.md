@@ -1,6 +1,6 @@
 # ¡Hola! Soy Cristina 👋
 
-Estudio 1.º de **Desarrollo de Aplicaciones Multiplataforma** (DAM). ESCRIBE AQUÍ QUÉ TE INTERESA Y QUÉ TE GUSTARÍA HACER.
+Estudio 1.º de **Desarrollo de Aplicaciones Multiplataforma** (DAM).
 
 ## Qué estoy aprendiendo
 
