@@ -1,16 +1,13 @@
-## Hi there 👋
+# ¡Hola! Soy Cristina 👋
 
-<!--
-**criskiko8/criskiko8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudio 1.º de **Desarrollo de Aplicaciones Multiplataforma** (DAM). ESCRIBE AQUÍ QUÉ TE INTERESA Y QUÉ TE GUSTARÍA HACER.
 
-Here are some ideas to get you started:
+## Qué estoy aprendiendo
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Java
+- HTML y CSS
+- Git y GitHub
+
+## Mi portfolio
+
+👉 [Visita mi portfolio](https://criskiko8.github.io/portfolio/)
